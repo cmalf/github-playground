@@ -8,11 +8,11 @@ and small experiments that do not belong in a real project.
 | Achievement | Status |
 | --- | --- |
 | Pull Shark | Earned |
-| Pair Extraordinaire | Earned, silver |
+| Starstruck | Earned, silver |
 | Quickdraw | Earned |
-| YOLO | Earned |
+| YOLO | Planned |
+| Pair Extraordinaire | Planned |
 | Galaxy Brain | Planned |
-| Starstruck | Planned |
 
 ## Notes
 
